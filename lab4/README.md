@@ -54,4 +54,4 @@ python verify.py
 | Орен–Найар | config_oren_nayar.json | output/oren_nayar.bmp | output/surface.stl |
 
 4624 вершины, 8978 треугольников. Оболочка открытая, как исходная карта.
-Размер изображения 720 × 640. Для сохранения вывода проверки выполните `python verify.py > output/verification.txt`.
+Размер изображения 720 × 640.
